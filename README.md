@@ -1,6 +1,6 @@
 # Hi, I'm John G. Amachi Cielo
 
-### IT Infrastructure & Operations | Cloud Automation | Data & AI
+### IT Infrastructure & Operations | Cloud & Automation | Data & AI
 
 I'm an IT & Infrastructure Coordinator based in the Netherlands, with a background in Microsoft Azure, IT systems, and industrial operations.
 
