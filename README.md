@@ -1,14 +1,16 @@
 # Hi, I'm John G. Amachi Cielo
 
-### Data & ML Platform Engineering | Azure | MLOps
+### IT Infrastructure & Operations | Cloud Automation | Data & AI
 
-I develop portfolio projects that connect data pipelines, machine learning, and cloud infrastructure with operational problems.
+I'm an IT & Infrastructure Coordinator based in the Netherlands, with a background in Microsoft Azure, IT systems, and industrial operations.
 
-My background combines industrial operations, IT support, and an Azure cloud internship. I am interested in how systems behave beyond model training: how data is prepared, workflows are automated, models are served, and failures are detected.
+My interests lie at the intersection of infrastructure, cloud engineering, automation, and data platforms.
+
+I build practical projects involving Python, SQL, Docker, Terraform, Azure, and machine learning, with a focus on reliability, automation, and solving real-world problems.
 
 Based in the Netherlands · EU citizen · Open to relocation across Europe
 
-**Seeking opportunities in Data Engineering, Cloud Engineering, and MLOps.**
+**Building expertise in infrastructure automation, cloud platforms, and data engineering.**
 
 ## Selected engineering projects
 
